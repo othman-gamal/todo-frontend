@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Your Todos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Your Todos</h2>
+
+  <input type="text" id="newTodo" placeholder="New todo">
+  <button id="addBtn">Add Todo</button>
+  <button id="deleteAllBtn">Delete All</button>
+  <button id="logoutBtn">Logout</button>
+
+  <table id="todoTable">
+    <tr>
+      <th>Title</th>
+      <th>Actions</th>
+    </tr>
+  </table>
+
+  <!-- Modal -->
+  <div id="modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5);">
+    <div style="background:#fff; margin:100px auto; padding:20px; width:300px; border-radius:8px; position:relative;">
+      <h3>Edit Todo</h3>
+      <input type="text" id="modalInput">
+      <button id="saveBtn">Save</button>
+      <button id="closeBtn">Close</button>
+    </div>
+  </div>
+
+  <script src="todos.js"></script>
+</body>
+</html>
